@@ -1,0 +1,62 @@
+body{
+background: url("../imagen/fondo.jpg");
+background-repeat:no-repeat ;
+background-position: center;
+background-attachment:fixed ;
+}
+
+a{
+font: size 30px;
+text-align:none ;
+margin:20px ;
+background:rgb(42, 30, 210) ;
+padding:15px ;
+display: inline-block;
+color:rgb(7, 103, 182) ;
+box-shadow:8px 8px 8px black ;
+}
+a:hover {
+     box-shadow: 4px 4px 4px ;
+     background: rgb(200, 255, 0) ;
+     color:rgb(58, 194, 182) ;
+}
+a:active{
+    box-shadow:none ;
+    background:yellow ;
+    color:black ;
+}
+div{
+width:75% ;
+background:rgb(10, 132, 136) ;
+margin: 25px;
+padding:5px ;
+border:5px rgb(11, 2, 51) ;
+}
+h1{
+color:rgb(14, 0, 0) ;
+font-size:45px ;
+font-family:'Times New Roman', Times, serif ;
+}
+h2{
+color:rgb(15, 15, 133) ;
+font-size:35px ;
+font-family:'Times New Roman', Times, serif ;
+}
+h3{
+color: rgb(8, 8, 88);
+font-size:30px ;
+font-family: 'Times New Roman', Times, serif;
+}
+p{
+color: black ;
+font-size: 20px;
+font-family:'Times New Roman', Times, serif ;
+}
+img{
+width:350px ;
+height:250px ;
+margin: 20px;
+align-items: center;
+border-radius:rgb(255, 208, 0)  ;
+border:15px yellow ;
+}
